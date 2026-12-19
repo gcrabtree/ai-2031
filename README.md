@@ -23,3 +23,7 @@ Written by Greg Crabtree, with assistance from Claude (Claude Fable 5.2, made by
 The page is a single self-contained file, `index.html`, with no build step and no external dependencies. It works offline once loaded, and checklist ticks are stored only in the reader's own browser.
 
 Nothing here is personal financial, legal or medical advice.
+
+## License
+
+Copyright © 2026 Greg Crabtree. All rights reserved. You are welcome to read the page, link to it, and print a copy for your own household. Copying, republishing or adapting it needs written permission. See [LICENSE](LICENSE).
