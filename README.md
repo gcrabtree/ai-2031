@@ -1,4 +1,6 @@
-# Where AI could take us by 2036, and how to prepare
+# AI and the next five years: what could happen, and how to prepare
+
+Plus a rougher look at where it could settle by 2036.
 
 A plain-language guide for people who are concerned about AI but don't follow the field.
 
@@ -10,11 +12,11 @@ It covers:
 - how AI reaches everyday life: scams, jobs, children, and knowing what is real
 - short preparedness plans for eight kinds of household, and a 12-step checklist with free, low-cost and fuller versions of each step
 - what a citizen can do, and how to live with the worry
-- a forecast: an interactive map of where AI could lead by 2036, with estimated odds for each path, and the sources behind it
+- a forecast: what the next five years could look like, and an interactive map of where it could settle by 2036, with estimated odds for each path and the sources behind it
 
 ## Version
 
-Version 1.0, 19 December 2026. The version history is at the bottom of the page. The page is updated when something major changes: a major new model, a serious incident, or one of the events on the map.
+Version 1.1, 19 December 2026. The version history is at the bottom of the page. The page is updated when something major changes: a major new model, a serious incident, or one of the events on the map.
 
 ## About
 

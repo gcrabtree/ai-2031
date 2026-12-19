@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Greg Crabtree, with assistance from Claude">
-<meta name="version" content="1.0">
+<meta name="version" content="1.1">
 <meta name="date" content="2026-12-19">
-<title>Where AI could take us by 2036</title>
+<title>AI and the next five years: what could happen, and how to prepare</title>
 <meta name="claude:search" content="A plain-language guide to how AI, AI-powered hacking and world politics could unfold from December 2026 to 2036. Readers pick a branch at each fork, see the odds, adjust them with sliders, and read a household preparedness checklist with step-by-step actions. Includes charts, a clickable map of possible futures, a glossary and a source list.">
 <style>
 /* Layout idea: one reading column, dense tool panels, numbers in mono. Cool slate neutrals, one blue accent, status colors only for outcome tone. */
@@ -67,6 +67,8 @@ li.done{color:var(--muted)}
 .jump a{border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--surface);text-decoration:none}
 .jump a:hover{border-color:var(--accent)}
 .intro{display:flex;flex-direction:column;gap:10px}
+.top .sub{font-family:var(--display);font-weight:600;font-size:17px;color:var(--muted);margin-top:-6px}
+.settle small{display:block;color:var(--muted);font-size:13px}
 .three{border-left:4px solid var(--accent);font-size:15px}
 .three ol{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
@@ -176,8 +178,9 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 <noscript><p class="card">This page needs JavaScript turned on to show the checklist, the map and the source links.</p></noscript>
 
 <section class="top">
-  <div class="date">By Greg Crabtree, with assistance from Claude · Version 1.0 · 19 December 2026 · looks ahead to 2036</div>
-  <h1>Where AI could take us by 2036, and how to prepare</h1>
+  <div class="date">By Greg Crabtree, with assistance from Claude · Version 1.1 · 19 December 2026</div>
+  <h1>AI and the next five years: what could happen, and how to prepare</h1>
+  <p class="sub">Plus a rougher look at where it could settle by 2036.</p>
   <div class="intro" id="intro">
     <h2>Intro</h2>
     <p>An already complex world is rapidly becoming harder to navigate. Nations and regions are increasingly dependent on one another, and conflicts ripple across many fronts.</p>
@@ -189,7 +192,7 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
     <p class="small muted">Note: I put this together using Claude Fable 5.2.</p>
   </div>
   <h2>What this page is about</h2>
-  <p>Most people use AI as a helper: it answers a question or drafts an email. The newest systems do something different. They carry out long jobs on their own, including writing software, finding security holes, and helping to build the next generation of AI. This page maps where that could lead over ten years, how likely each path looks, and what an ordinary household can do about it.</p>
+  <p>Most people use AI as a helper: it answers a question or drafts an email. The newest systems do something different. They carry out long jobs on their own, including writing software, finding security holes, and helping to build the next generation of AI. This page maps where that could lead over the next five years, with a rougher sketch of where things could settle by 2036, how likely each path looks, and what an ordinary household can do about it.</p>
   <div class="bottomline">
     <p><strong>The short version.</strong> Two things are racing each other right now. One is a wave of AI-powered hacking that is already disrupting banks and government services. The other is AI getting good enough to do most of the work of improving itself, which would make progress much faster.</p>
     <p>Claude estimates there is about a 30% chance the second happens by early 2028, and about a 21% chance that a hacking attack first knocks out an essential service, such as power or payments, for several days in a major country.</p>
@@ -616,8 +619,10 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
     <div class="card"><span class="y">2029</span><span class="ifp">If the pace holds</span><div><b>What AI can do</b>On more than half of paths, AI now out-researches people and progress is several times faster than in 2025. Robots for warehouses and factories start to spread.</div><div><b>Security</b>The central worry becomes whether anyone can verify what the most capable systems are doing. Pressure on Taiwan peaks.</div><div><b>Economy and politics</b>A new president chooses between a government-run AI program, a deal with China, or strict licensing. Office job losses show up in the statistics.</div></div>
     <div class="card"><span class="y">2030</span><span class="ifp">If the pace holds</span><div><b>What AI can do</b>Outperform experts across most sciences. Chips and electricity, not ideas, set the limit.</div><div><b>Security</b>The first real test of whether people stay in control on the fast paths: a failure that is caught, a clean record, or a loss.</div><div><b>Economy and politics</b>New medicines and materials found in months instead of years. Elections fought over taxing automation and giving the public a share.</div></div>
     <div class="card"><span class="y">2031</span><span class="ifp">If the pace holds</span><div><b>What AI can do</b>Direct research and much industrial planning on nearly every path. Building things in the physical world is now the slow part.</div><div><b>Security</b>Whoever runs the leading systems has a military and intelligence advantage that is very hard to match.</div><div><b>Economy and politics</b>The argument over who owns the gains: payments to the public, special taxes, government takeover, or a pact between owners and the state.</div></div>
-    <div class="card"><span class="y">2032 to 2036</span><span class="ifp">If the pace holds</span><div><b>What AI can do</b>Limited mainly by power plants, chip factories, robots and permits.</div><div><b>Security</b>Either rules that are checked and enforced, a tense stand-off, one dominant holder, or a failure that cannot be undone.</div><div><b>Economy and politics</b>The 84 possible endings in the map below. Wages matter less; what you own, and what the public owns, matter more.</div></div>
   </div>
+  <h3>After 2031: where it could settle by 2036</h3>
+  <p>This is the least certain part of the page. Past 2031 there are no outside forecasts to lean on, so nothing here is given year by year. The endings on the map fall into seven kinds, shown with Claude's combined odds for each. Treat them as rough sketches.</p>
+  <div class="card agg settle" id="settle"></div>
 </section>
 
 <section id="explore" style="scroll-margin-top:12px">
@@ -678,6 +683,7 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 <section>
   <h2>How this was made, and its limits</h2>
   <p>The map was built with Claude, which read current reporting and research, identified the decisions that matter most, and assigned each possible outcome a probability. At every fork the choices cannot overlap and their odds add to 100%. The overall odds of a path are the odds at each fork multiplied together.</p>
+  <p>The detail on this page runs to about 2031. Everything after that is a sketch: the map's endings describe where each path could settle by 2036, in a sentence or two, and are grouped into seven broad kinds in place of a year-by-year account.</p>
   <p>Where respected outside forecasts exist, the estimates start from them. Where none exist, which is true of everything after 2030, the number is Claude's judgment and is rated low for how solid it is. Most of the map assumes AI keeps improving at roughly today's pace. Progress stalling instead is offered as a choice after four of the five opening branches; the fifth is an early takeoff, which rules a stall out. Its odds are also Claude's judgment.</p>
   <p>Its weaknesses: real history mixes several stories at once, while a tree forces one per path. Many later forks ask the same two questions, whether people stay in control and who owns the gains, so some endings resemble each other. Several news items come from summaries of reports that Claude could not read directly; those are labeled secondary in the list below. Some of the evidence comes from Anthropic, the company that makes Claude, which assisted with this page.</p>
   <p>One figure is Claude's own arithmetic. No published source gives the length of job Anthropic's internal Model 7 can do alone. The 200-hour estimate takes the 39 hours METR measured for the best public Anthropic model, and applies Anthropic's statement that every 5 points on its capability index roughly doubles that length. Model 7 scores about 186 and the public model about 175, which gives five times 39. Using an earlier published score of 169 for the public model gives about 400 hours instead.</p>
@@ -686,6 +692,7 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
   <div class="card tbl"><table>
     <thead><tr><th>Version</th><th>Date</th><th>What changed</th></tr></thead>
     <tbody>
+      <tr><td>1.1</td><td>19 December 2026</td><td>Retitled to match what the page covers: detailed to about 2031, with a rougher sketch to 2036. The single 2032 to 2036 card is replaced by seven kinds of ending with combined odds. Added the Intro, a Disclaimer section and a copyright notice.</td></tr>
       <tr><td>1.0</td><td>19 December 2026</td><td>First dated release. Household plans for eight kinds of household, a 12-step checklist with budget levels, everyday-life guidance, sections on civic action and on living with the worry, and the forecast map with 84 endings.</td></tr>
     </tbody>
   </table></div>
@@ -1229,7 +1236,7 @@ document.getElementById("panel").addEventListener("input",e=>{
   oth.forEach((c,i)=>{state.w[c.id]=(so?cur[i]/so:1/oth.length)*(1-v)});state.w[k]=v;
   oth.forEach(c=>{document.getElementById("sl-"+c.id).value=Math.round(cond(c)*100)});
   n.kids.forEach(c=>{document.getElementById("sv-"+c.id).textContent=pct(cond(c));document.getElementById("cp-"+c.id).textContent=pct(cond(c))+" here · "+pct(cum(c))+" overall";document.getElementById("cb-"+c.id).style.width=cond(c)*100+"%"});
-  renderMap();renderAgg();save();
+  renderMap();renderAgg();renderSettle();save();
 });
 
 document.getElementById("panel").addEventListener("change",e=>{if(e.target.dataset&&e.target.dataset.k)renderStories()});
@@ -1262,6 +1269,19 @@ function renderAgg(){
   h+=`<p class="small muted" style="margin-top:6px">Bars are scaled to 50%. Endings by kind: `+tones.map(([t,p])=>`<span class="tone ${t}" style="margin-right:6px">${TONE[t]} ${pct(p)}</span>`).join("")+`</p>`;
   document.getElementById("agg").innerHTML=h;
 }
+
+/* ---------- where it could settle: endings grouped into kinds ---------- */
+const KIND=[
+ ["shared","Controlled and widely shared","People stay in control of AI, and the benefits reach most households."],
+ ["conc","Controlled, but held by a few","People stay in control, but a few companies or governments hold most of the power and the gains."],
+ ["open","Still contested","No settled outcome: progress is slowed by law, fought over in politics, or still being raced for."],
+ ["loc","A serious failure, then tighter limits","An AI failure is caught and contained, at real cost, and stricter limits follow."],
+ ["gp","Stand-off or war between powers","A lasting stand-off, or a war, between major powers with AI at the center."],
+ ["stall","AI stays an ordinary tool","Progress stalls and the large changes do not arrive."],
+ ["unrec","Control lost for good","People permanently lose control of AI."]];
+function kindOf(n){return has(n,"unrec")?"unrec":has(n,"stall")?"stall":has(n,"gp")?"gp":has(n,"conc")?"conc":n.tone==="good"?"shared":has(n,"loc")?"loc":"open"}
+function renderSettle(){const tot={};leaves.forEach(n=>{const k=kindOf(n);tot[k]=(tot[k]||0)+cum(n)});
+  document.getElementById("settle").innerHTML=KIND.map(([k,l,d])=>`<div class="aggrow"><span><b>${l}</b><small>${d}</small></span><span class="aggbar"><i style="width:${Math.min((tot[k]||0)*100/0.5,100)}%"></i></span><span class="num">${pct(tot[k]||0)}</span></div>`).join("")+`<p class="small muted" style="margin-top:6px">Bars are scaled to 50%. Each ending is counted once, so the seven add up to 100%.</p>`}
 
 /* ---------- charts ---------- */
 const tip=document.getElementById("tip");
@@ -1344,7 +1364,7 @@ function renderStories(){
     return `<details class="lever"><summary><span class="lt">${lab}: ${esc(n.t)}</span><span class="sc"><span class="tone ${n.tone}">${TONE[n.tone]} ending</span><span class="pill">Overall ${pct(cum(n))}</span></span></summary><div class="steps"><ol>`+P.map(x=>`<li><b>${esc(x.t)}</b> <span class="when">${esc(x.when)}</span><br>${esc(x.s)}</li>`).join("")+`</ol><div class="tools"><button class="btn" data-go="${n.id}">Open this ending in the explorer</button></div><div class="note">Even the most likely single path is unlikely. There are ${leaves.length} endings, and the odds are spread thinly across them.</div></div></details>`}).join("");
 }
 document.getElementById("stories").addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g)go(g.dataset.go)});
-function render(){renderPanel();renderMap();renderAgg();renderStories()}
+function render(){renderPanel();renderMap();renderAgg();renderStories();renderSettle()}
 function start(d){if(d&&d.cur&&by[d.cur])state={cur:d.cur,w:d.w||{},edit:false};
   horizon();extrap();
   bars("c-capex",[{l:"2025",v:492,tip:"2025: about $492 billion (UBS estimate)"},{l:"2026",v:800,tip:"2026: about $800B on track (Goldman Sachs)"},{l:"2027",v:1200,fc:1,tip:"2027 forecast: $1.2T (Goldman Sachs)"},{l:"2028",v:1400,fc:1,tip:"2028 forecast: $1.4T (Goldman Sachs)"}],1600,v=>v>=1000?"$"+(v/1000).toFixed(1)+"T":"$"+v+"B");
