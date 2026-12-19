@@ -4,7 +4,7 @@ Plus a rougher look at where it could settle by 2036.
 
 A plain-language guide for people who are concerned about AI but don't follow the field.
 
-**Read it here: https://gcrabtree.github.io/ai-2036/**
+**Read it here: https://gcrabtree.github.io/ai-2031/**
 
 It covers:
 
